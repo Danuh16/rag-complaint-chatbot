@@ -4,7 +4,7 @@ A Retrieval-Augmented Generation (RAG) system that transforms raw CFPB customer 
 
 ## Business Context
 
-CrediTrust Financial receives thousands of complaints per month across four product lines. This tool lets non-technical stakeholders ask plain-English questions (e.g., *"Why are customers unhappy with Credit Cards?"*) and receive synthesized, evidence-backed answers in seconds.
+CrediTrust Financial receives thousands of complaints per month across four product lines. This tool lets non-technical stakeholders ask plain-English questions (e.g., _"Why are customers unhappy with Credit Cards?"_) and receive synthesized, evidence-backed answers in seconds.
 
 **Target products:** Credit Cards · Personal Loans · Savings Accounts · Money Transfers
 
@@ -51,6 +51,7 @@ Download the full CFPB complaint dataset (CSV) from:
 https://www.consumerfinance.gov/data-research/consumer-complaints/#download-the-data
 
 Place it at:
+
 ```
 data/raw/complaints.csv
 ```
@@ -66,6 +67,7 @@ jupyter lab notebooks/01_eda_preprocessing.ipynb
 ```
 
 Performs EDA, filters to the four target products, cleans narratives, and saves:
+
 - `data/processed/filtered_complaints.csv`
 - Visualisation PNGs in `data/processed/`
 
@@ -99,12 +101,12 @@ CI runs automatically on every push and pull request via GitHub Actions.
 
 ## Key Design Decisions
 
-| Decision | Choice | Rationale |
-|---|---|---|
-| Embedding model | `all-MiniLM-L6-v2` | Strong semantic quality, 384-dim, fast inference |
-| Vector store | ChromaDB / FAISS | ChromaDB for ease; FAISS for performance at scale |
-| Chunk size | 500 chars / 50 overlap | Balances context richness and retrieval precision |
-| UI framework | Gradio | Rapid prototyping, shareable links |
+| Decision        | Choice                 | Rationale                                         |
+| --------------- | ---------------------- | ------------------------------------------------- |
+| Embedding model | `all-MiniLM-L6-v2`     | Strong semantic quality, 384-dim, fast inference  |
+| Vector store    | ChromaDB / FAISS       | ChromaDB for ease; FAISS for performance at scale |
+| Chunk size      | 500 chars / 50 overlap | Balances context richness and retrieval precision |
+| UI framework    | Gradio                 | Rapid prototyping, shareable links                |
 
 ---
 
@@ -120,4 +122,4 @@ CI runs automatically on every push and pull request via GitHub Actions.
 
 ## Team
 
-Built as part of 10 Academy Week 7 — *Intelligent Complaint Analysis for Financial Services*.
+Built as part of 10 Academy Week 7 — _Intelligent Complaint Analysis for Financial Services_.
