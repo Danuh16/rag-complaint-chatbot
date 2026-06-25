@@ -9,7 +9,10 @@ from dataclasses import dataclass, field
 from typing import Any
 
 import pandas as pd
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+try:
+    from langchain_text_splitters import RecursiveCharacterTextSplitter
+except ImportError:
+    from langchain.text_splitter import RecursiveCharacterTextSplitter
 
 
 # ---------------------------------------------------------------------------
